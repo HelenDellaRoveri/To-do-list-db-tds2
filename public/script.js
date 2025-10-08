@@ -4,7 +4,6 @@ class Task {
         this.completed = false;
     }
 
-
     toggleComplete() {
         this.completed = !this.completed;
     }
@@ -23,7 +22,6 @@ class TaskManager {
         const tasks = await response.json();
         this.render(tasks);
     }
-
 
     async addTask(description) {
         await fetch('/tasks', {
